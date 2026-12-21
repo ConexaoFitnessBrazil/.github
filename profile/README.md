@@ -55,6 +55,7 @@ O gradiente-assinatura vai do ouro ao laranja, sempre sobre o preto.
 - WhatsApp: [wa.me/5521984874699](https://wa.me/5521984874699)
 - Site: **conexaofitnessbrazil.com.br** (em breve)
 - Endereço: Rua Senador Furtado, 34, Maracanã, Rio de Janeiro
+- Site feito por: [guilmoreira@outlook.com](mailto:guilmoreira@outlook.com)
 
 ## Repositórios (privados, só para a equipe)
 
